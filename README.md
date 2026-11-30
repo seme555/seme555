@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/pipeline-hero.svg" alt="Data pipeline schematic: SOURCE, INGEST, MODEL, SERVE" width="100%" />
+  <img src="./assets/profile-banner.png" alt="Semere Abera — Data Engineer, Python Backend and AI Systems" width="100%" />
 </p>
 
 # Semere Abera
