@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./assets/profile-banner.png" alt="Semere Abera — Data Engineering, Backend Infrastructure and AI Systems" width="100%" />
-</p>
-
 # Semere Abera Osabo
 
 **Data & Backend Engineer · Data Infrastructure · AI Systems**
