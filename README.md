@@ -8,7 +8,7 @@
 
 I design Python pipelines and backend services that acquire data from complex sources, validate it, and deliver it in a form teams can use. Open to **full-time Data Engineer** and **Python / Backend Engineer** roles.
 
-[Portfolio](https://semere-abera.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/semere-abera-75aba726b/) · [Email](mailto:semereabera1111@gmail.com)
+[Portfolio](https://semereabera.com) · [semereabera.dev](https://semereabera.dev) · [CV](https://semereabera.com/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/semere-abera-75aba726b/) · [Email](mailto:semereabera1111@gmail.com)
 
 ---
 
@@ -39,7 +39,7 @@ FastAPI service with a Redis-backed queue, retries with backoff, circuit breakin
 
 Terminal UI for Celery events: live task stream, failure and traceback inspection, and retry from the broker — no application code changes beyond `--events`.
 
-Client delivery stays private. One public write-up: [Large-Scale Real Estate Data Engineering](https://semere-abera.vercel.app/projects/large-scale-real-estate-data-engineering).
+Client delivery stays private. One public write-up: [Large-Scale Real Estate Data Engineering](https://semereabera.com/projects/large-scale-real-estate-data-engineering).
 
 ---
 
