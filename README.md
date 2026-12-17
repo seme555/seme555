@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="./assets/profile-banner.png" alt="Semere Abera — Data Engineering, Backend Infrastructure and AI Systems" width="100%" />
+</p>
+
+<sub>Current Upwork status: <strong>Top Rated · 100% Job Success Score · 20+ jobs.</strong> This supersedes the older credential labels in the banner.</sub>
+
 # Semere Abera Osabo
 
 **Data & Backend Engineer · Data Infrastructure · AI Systems**
